@@ -28,7 +28,7 @@
     "@types/uuid": "^11.0.0",
     "better-sqlite3": "^13.2.0",
     "clsx": "^2.1.1",
-    "framer-motion": "^14.14.0",
+    "framer-motion": "^15.0.1",
     "lucide-react": "^1.84.0",
     "next": "^16.4.6",
     "react": "19.3.1",
